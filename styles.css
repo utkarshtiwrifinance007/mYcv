@@ -1,0 +1,32 @@
+/* Simple modern responsive resume style */
+:root{
+  --bg:#0f1724;
+  --card:#0b1220;
+  --accent:#7dd3fc;
+  --muted: #9aa6b2;
+  --text: #e6eef6;
+  --glass: rgba(255,255,255,0.03);
+  font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;background:linear-gradient(180deg,#071026 0%, #071833 60%);color:var(--text);-webkit-font-smoothing:antialiased}
+.container{max-width:980px;margin:0 auto;padding:28px}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.site-header{padding:22px 0;border-bottom:1px solid rgba(255,255,255,0.03);position:sticky;top:0;background:transparent;backdrop-filter:blur(6px);z-index:20}
+.brand h1{margin:0;font-size:22px}
+.brand .tagline{margin:2px 0 0;color:var(--muted);font-size:13px}
+.nav a{color:var(--muted);text-decoration:none;margin-left:14px;font-size:14px}
+.card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:20px;border-radius:12px;margin:20px 0;box-shadow:0 6px 18px rgba(2,6,23,0.6)}
+.meta{list-style:none;padding:0;margin:10px 0 0;color:var(--muted)}
+.meta li{margin:6px 0}
+.exp-item h3{margin:0 0 6px;font-size:16px}
+.proj h4{margin:0 0 6px}
+.skill-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.small{color:var(--muted);font-size:13px}
+.site-footer{padding:20px 0;color:var(--muted);text-align:center;border-top:1px solid rgba(255,255,255,0.02)}
+a{color:var(--accent)}
+@media (max-width:760px){
+  .header-inner{flex-direction:column;align-items:flex-start}
+  .nav{display:flex;flex-wrap:wrap;gap:8px}
+  .nav a{margin:0}
+}
